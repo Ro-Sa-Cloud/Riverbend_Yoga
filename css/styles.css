@@ -1,0 +1,169 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    font-size: 1rem;
+    line-height: 1.6;
+    color:rgb(43, 70, 60);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color:rgb(61, 100, 86);
+    text-align: center;
+    letter-spacing: 1px;
+    border-bottom: 2px solid rgb(248, 165, 11);
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 18px;
+    color:rgb(61, 100, 86);
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    color:rgb(61, 100, 86);
+}
+
+p {
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+a {
+    color:rgb(97, 152, 131);
+}
+
+li {
+    font-size: 16px;
+    color:rgb(97, 152, 131);
+   }
+
+a:link {
+    color:rgb(97, 152, 131);
+}
+
+a:visited {
+    color:rgb(43, 70, 60);
+}
+
+a:hover {
+    color:rgb(248, 165, 11);
+}
+
+a:focus {
+    color:rgb(248, 165, 11);
+    outline: 2px solid rgb(43, 70, 60);
+}
+
+a:active {
+     color: black;
+}
+
+main {
+max-width: 800px;
+margin: 0 auto;
+}
+
+.center-img {
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+   max-width: 100%;
+   height: auto;
+}
+
+.highlight {
+background-color: rgba(248, 165, 11, 0.774);
+color:white;
+padding: 6px;
+}
+
+#navigation_menu {
+    color:rgb(97, 152, 131);
+    outline: none;
+    border-bottom: 2px solid rgb(43, 70, 60);
+}
+
+.main-navigation {
+    display:flex;
+    justify-content: space-around;
+    flex-direction:column;
+    padding:0;
+    margin-bottom: 20;
+}
+
+
+@media (min-width: 768px){
+.main-navigation {
+flex-direction:row;
+}
+}
+
+.navigation-item {
+list-style: none;
+}
+
+
+/* Sign Up Button */
+.signup-btn {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 12px 20px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+
+  background-color:rgb(61, 100, 86);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signup-btn:hover {
+  background-color: rgba(248, 165, 11, 0.774);
+  color: rgb(43, 70, 60);
+  outline: 2px solid rgb(43, 70, 60);
+}
+
+:root {
+--bg-color: #ffffff;
+--text-color:rgb(43, 70, 60);
+}
+
+/* Color scheme Preference */
+@media (prefers-color-scheme: dark) {
+:root {
+--bg-color: rgb(43, 70, 60);
+--text-color:white;
+}
+}
+
+body {
+background-color: var(--bg-color);
+color: var(--text-color);
+}
+
+/*Error message styles for JS validation*/
+.error-message{
+color: darkred;
+font-size: 0.875rem;
+}
+
+.input-error{
+    border-color: rgb(165, 62, 62);
+}
+
+
