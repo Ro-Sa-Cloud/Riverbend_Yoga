@@ -37,19 +37,19 @@ errorSpan.textContent = '';
 
 //Specific requirements for each text field & corresponding error messages if not met
 
-    if (fname.length<2 || fname.length>20){
+    if (fname.trim().length<2 || fname.trim().length>20){
         showError('fname' , 'First Name is required and must be between 2 and 20 characters long.');
         isValid=false;
     }else{
-        clearError('fname')
+        clearError('fname');
         isValid=true;
     }
 
-    if (lname.length<2 || lname.length>20){
+    if (lname.trim().length<2 || lname.trim().length>20){
         showError('lname' , 'Last Name is required and must be between 2 and 20 characters long.');
         isValid=false;
     }else{
-        clearError('lname')
+        clearError('lname');
         isValid=true;
     }
 
@@ -60,7 +60,7 @@ errorSpan.textContent = '';
         showError ('email' , 'Please enter a valid email address!');
         isValid=false;
     }else{
-        clearError('email')
+        clearError('email');
         isValid=true;
     }
 
@@ -68,7 +68,7 @@ errorSpan.textContent = '';
         showError('phone','Phone number is optional but must match format "123-456-7890".');
         isValid=false;
     }else{
-        clearError('phone')
+        clearError('phone');
         isValid=true;
     }
 
