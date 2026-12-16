@@ -1,5 +1,6 @@
 const form = document.querySelector('#signup-form');
 
+//Listen for submission attempt, prevent submission before validation, remove session storage items after submission
 form.addEventListener ('submit' , function (event){
     event.preventDefault();
 
@@ -75,5 +76,16 @@ errorSpan.textContent = '';
     if (isValid){
         form.submit();
     }
+//Save form data to session storage whenever user input changes
+form.addEventListener('input' ,function (event){
+
+const formdata = new FormData (form);
+const object = Object.fromEntries (formdata);
+
+const json = JSON.stringify(object);
+
+sessionStorage.setItem('form' , json);
+})
+
 });
 
