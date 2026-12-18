@@ -147,6 +147,10 @@ list-style: none;
 :root {
 --bg-color: rgb(43, 70, 60);
 --text-color:white;
+--heading-color:rgb(176, 230, 188) ;
+--link-color: rgb(176, 230, 188);
+--link-visited: white;
+--link-focus-outline: rgb(176, 230, 188);
 }
 }
 
@@ -154,6 +158,23 @@ body {
 background-color: var(--bg-color);
 color: var(--text-color);
 }
+
+h1, h2, h3 {
+  color: var(--heading-color);
+}
+
+a {
+    color: var(--link-color);
+}
+
+a:visited {
+    color: var(--link-visited);
+}
+
+a:focus {
+    outline: var(--link-focus-outline);
+}
+
 
 /*Error message styles for JS validation*/
 .error-message{
