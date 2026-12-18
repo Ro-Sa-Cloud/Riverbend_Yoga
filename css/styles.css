@@ -150,7 +150,10 @@ list-style: none;
 --heading-color:rgb(176, 230, 188) ;
 --link-color: rgb(176, 230, 188);
 --link-visited: white;
+--link-hover: rgb(248, 165, 11);
+--link-focus: rgb(248, 165, 11);
 --link-focus-outline: rgb(176, 230, 188);
+--link-active: rgb(248, 165, 11);
 }
 }
 
@@ -171,8 +174,17 @@ a:visited {
     color: var(--link-visited);
 }
 
+a:hover {
+    color: var(--link-hover);
+}
+
 a:focus {
+    color: var(--link-focus);
     outline: var(--link-focus-outline);
+}
+
+a:active{
+    color: var(--link-active);
 }
 
 
